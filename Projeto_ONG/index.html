@@ -15,8 +15,13 @@
                     <h1>IPAB</h1>
                 </div>
             </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <div class="menu">
+            <div class="menu" id="menu">
                 <a href="">Home</a>
                 <a href="">Sobre</a>
                 <a href="">Projetos</a>
@@ -43,7 +48,7 @@
                         <p class="data">18 de Outubro, 2026</p>
                         <h3>IPAB é conttemplado com prêmio nacional por resgate do Mico-Leã...</h3>
                         <p>A equipe científica do instituto foi homenageada por conectar mais de 1.200 hectares de floresta fragmentada na Mata Atlântica fluminense.</p>
-                        <a href="">Ler Matéria Completa &#8594;</a>
+                        <a href="https://micoleao.org.br/micos-leoes-dourados-resgatados-na-africa-vitimas-do-trafico-internacional-voltam-a-natureza/">Ler Matéria Completa &#8594;</a>
                     </div>
                 </div>
 
@@ -53,7 +58,7 @@
                         <p class="data">05 de Outubro, 2026</p>
                         <h3>Programa "Curimins do Bioma" capacita 5.000 alunos em escolas...</h3>
                         <p>Oficinas lídicas com réplicas e realidade aumentada ensinam crianças rurais a protegerem espécies ameaçadas locais.</p>
-                        <a href="">Ler Matéria Completa &#8594;</a>
+                        <a href="https://lagosul.com.br/projeto-curumins-leva-indigenas-para-escolas-no-df-e-entorno/">Ler Matéria Completa &#8594;</a>
                     </div>
                 </div>
 
@@ -63,7 +68,7 @@
                         <p class="data">22 de Setembro, 2026</p>
                         <h3>Onça-pintada resgatada de queimada retorna com sucesso à...</h3>
                         <p>Após 8 meses em tratamento intesivo no Centro de Reabilitação do IPAB, o felino recebe colar de monitoramento via satélite.</p>
-                        <a href="">Ler Matéria Completa &#8594;</a>
+                        <a href="https://apublica.org/2025/05/onca-pintada-resgatada-de-incendio-reflete-ameacas-a-amazonia/">Ler Matéria Completa &#8594;</a>
                     </div>
                 </div>
 
@@ -78,16 +83,17 @@
                     <h2>Espécies em Risco de Extinção</h2>
                 </div>
                 <div class="temasb2">
-                    <button>Todos os Biomas</button>
-                    <button>Mata Atlântica</button>
-                    <button>Cerrado</button>
-                    <button>Amazônia</button>
-                    <button>Caatinga</button>
+                    <button data-bioma="todos">Todos os Biomas</button>
+                    <button data-bioma="mata">Mata Atlântica</button>
+                    <button data-bioma="cerrado">Cerrado</button>
+                    <button data-bioma="amazonia">Amazônia</button>
+                    <button data-bioma="caatinga">Caatinga</button>
+                    <button data-bioma="litoral">Litoral</button>
                 </div>
             </div>
 
             <div class="cardsb2">
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="mata">
                     <img src="/imagens/mico.jpg" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">MATA ATLÂNTICA</p>
@@ -98,7 +104,7 @@
                     </div>
                 </div>
                 
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="cerrado">
                     <img src="/imagens/lobo-guara-27-fatos-sobre-este-belo-animal-brasileiro.webp" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">CERRADO</p>
@@ -109,7 +115,7 @@
                     </div>
                 </div>
 
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="amazonia">
                     <img src="/imagens/onça.jpg" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">AMAZÔNIA & PANTANAL</p>
@@ -120,7 +126,7 @@
                     </div>
                 </div>
 
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="caatinga">
                     <img src="/imagens/arara-azul-de-lear-1024x682-1.jpeg" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">CAATINGA</p>
@@ -131,7 +137,7 @@
                     </div>
                 </div>
 
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="litoral">
                     <img src="/imagens/peixe boi.jpg" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">LITORAL & ESTUÁRIOS</p>
@@ -142,7 +148,7 @@
                     </div>
                 </div>
 
-                <div class="cardb2">
+                <div class="cardb2" data-bioma="caatinga" >
                     <img src="/imagens/tatu bola.jpg" alt="">
                     <div class="inforcardb2">
                         <p class="tittlecardb2">CAATINGA & CARRADO</p>
@@ -238,14 +244,14 @@
                 </div>
 
                 <div class="inforb5">
-                    <h2>QUEM SOMOS</h2>
-                    <p>O IPAB - Instituto de Proteção à Fauna Brasileira trabalha para proteger a biodiversidade brasileira, com atenção especial a dois gigantes da nossa fauna: o Lobo-Guará e a Onça-Pintada. Essas espécies icônicas, ambas ameaçadas de extinção, desempenham papéis fundamentais nos ecossitemas onde vivem e são símbolos da importância da conservação da vida selvagem.
+                    <h2>PARCERIA COM ICAS</h2>
+                    <p>O ICAS – Instituto de Conservação de Animais Silvestres trabalha para proteger a biodiversidade brasileira, com atenção especial a dois gigantes da nossa fauna: o tatu-canastra e o tamanduá-bandeira. Essas espécies icônicas, ambas ameaçadas de extinção, desempenham papéis fundamentais nos ecossistemas onde vivem e são símbolos da importância da conservação da vida selvagem.
                     </p>
 
-                    <p>Nossa missão é promover a coexistência harmônica entre pessoas e biodiversidade, o que significa buscar soluções para que pessoas e a fauna silvestre compartilhem os mesmo espaços de forma equilibrada, minimazando impactos negativos e gerando benefícios ecológicos e sociais. Para isso, integramos ciência, engajamento social e ações de conservação.
+                    <p>Nossa missão é promover a coexistência harmônica entre pessoas e biodiversidade, o que significa buscar soluções para que pessoas e a fauna silvestre compartilhem os mesmos espaços de forma equilibrada, minimizando impactos negativos e gerando benefícios ecológicos e sociais. Para isso, integramos  ciência, engajamento social e ações de conservação.
                     </p>
 
-                    <p>Fundado em 2016, o IPAB surgiu para apoiar o Programa de Conservação da Onça-Pintada, que hoje atua nos biomas Pantanal, Cerrado, Mata Atlântica e Amazonia dedicando-se à pesquisa e proteção da Onça-Pintada.
+                    <p>Fundado em 2016, o ICAS surgiu para apoiar o Programa de Conservação do Tatu-Canastra, que hoje atua nos biomas Pantanal, Cerrado, Mata Atlântica e Amazonia  dedicando-se à pesquisa e proteção do maior tatu do mundo.
                     </p>
                 </div>
             </div>
@@ -340,7 +346,8 @@
         <p class="smal"><small>&copy; 2026 IPAB - Instituto de Proteção à Fauna Brasileira (Projeto Fictício de Demosntração)</small></p>
     </footer>
     
-
+    <script src="index.js"></script>
     
 </body>
+    
 </html>
