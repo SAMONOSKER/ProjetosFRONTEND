@@ -231,7 +231,16 @@
                         <a href="">R$ 50</a>
                         <a href="">R$ 100</a>
                     </div>
-                    <button>&#10084;&#65039; Doar com Pix ou Cartão</button>
+                    <button id="doar">&#10084;&#65039; Doar com Pix ou Cartão</button>
+                </div>
+
+                <div id="manutencao" class="janelaoverlay">
+                    <div class="janela">
+                        <div class="manutencaoicone">&#9888;</div>
+                        <h3>Sistema em Manutenção</h3>
+                        <p>Nosso sistema de doações via Pix e Cartão está passando por manutenção no momento. Por favor, tente novamente mais tarde.</p>
+                        <button id="btnfechar" type="button">Entendi</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -292,9 +301,9 @@
 
                 <div class="inputb6">
                     <label for="Nome Completo">NOME COMPLETO</label>
-                    <input type="text" placeholder="Digite seu nome">
+                    <input type="text" id="nome" placeholder="Digite seu nome">
                     <label for="e-mail de contato">E-MAIL DE CONTATO</label>
-                    <input type="email" placeholder="seu.email@exemplo.com">
+                    <input type="email" id="email" placeholder="seu.email@exemplo.com">
                     <label for="assunto">ASSUNTO</label>
                     <select name="" id="escolha">
                         <option value="Dúvidas sobre o Instituto">Dúvidas sobre o Instituto</option>
@@ -304,7 +313,18 @@
                     </select>
                     <label for="mansagem">MENSAGEM</label>
                     <input type="textarea" placeholder="Escreva sua mensagem aqui..." id="mensage">
-                    <button>Enviar Mensagem</button>
+                    <button id="enviar">Enviar Mensagem</button>
+                </div>
+
+                <div id="ipab" class="ipaboverlay">
+                    <div class="janelaaviso">
+                        <div class="icone">&#10003;</div>
+                        <h3>Obrigado por falar com IPAB</h3>
+                        <p id="confirmacao">
+                            Sua mensagem foi recebida com sucesso. Todas as atualizações e informações serão notificadas diretamente no seu e-mail.
+                        </p>
+                        <button type="button" id="confirmar">Confirmar</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -337,8 +357,19 @@
             <div class="bloco1">
                 <h5>BOLETIM INFORMATIVO</h5>
                 <p>Receba relatórios de expedição e fotos dos resgates diretamente no e-mail.</p>
-                <input type="email" placeholder="Seu melhor e-mail">
-                <button>Inscrever-se</button>
+                <input type="email" id="boletimemail" placeholder="Seu melhor e-mail">
+                <button id="inscrever">Inscrever-se</button>
+            </div>
+
+            <div id="boletim" class="boletimoverlay">
+                <div class="boletimjanela">
+                    <div class="boletimicone">&#10003;</div>
+                    <h3>Obrigado por nos acompanhar!</h3>
+                    <p id="boletimconfirmacao">
+                    Sua inscrição foi confirmada. Você será notificado pelo seu e-mail quando houver um novo boletim no site IPAB.
+                    </p>
+                    <button type="button" id="confirmarboletim">Confirmar</button>
+                </div>
             </div>
         </div>
         <hr>

@@ -547,6 +547,10 @@
     }
 }
 
+.inputdoacao button{
+    cursor: pointer;
+}
+
 
 .inputdoacao h3{
     font-weight: bolder;
@@ -577,6 +581,98 @@
     background-color: rgb(61, 197, 152);
     border: none;
     border-radius:  10px;
+}
+
+.janelaoverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(3px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.janelaoverlay.ativo {
+    display: flex;
+    animation: fadeInManutencao 0.25s ease;
+}
+
+.janela{
+    background-color: #ffffff;
+    max-width: 420px;
+    width: 100%;
+    padding: 36px 28px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.janela p{
+    padding-bottom: 10px;
+}
+
+.manutencaoicone {
+    width: 60px;
+    height: 60px;
+    background-color: #fef3c7;
+    color: #b45309;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+.manutencao h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    color: #1a202c;
+}
+
+.manutencao p {
+    margin: 0 0 26px 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+
+#btnfechar {
+    width: 100%;
+    padding: 13px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#btnfechar:hover {
+    background-color: #1b5e20;
+}
+
+#btnfechar:active {
+    transform: scale(0.99);
+}
+
+@keyframes fadeInManutencao {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 .b5{
@@ -730,6 +826,120 @@
     padding: 10px;
 }
 
+
+.inputb6 input.erro-input {
+    border-color: #d93025;
+    background-color: #fff8f8;
+    color: #d93025;
+    font-weight: 500;
+}
+
+.inputb6 input.erro-input::placeholder {
+    color: #d93025;
+    opacity: 1;
+}
+
+
+#enviar {
+    margin-top: 24px;
+    padding: 14px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.1s ease;
+}
+
+#enviar:hover {
+    background-color: #1b5e20;
+}
+
+#enviar:active {
+    transform: scale(0.99);
+}
+
+
+.ipaboverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(3px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.ipaboverlay.ativo {
+    display: flex;
+    animation: fadeIn 0.25s ease;
+}
+
+
+.janelaaviso {
+    background: #ffffff;
+    max-width: 420px;
+    width: 100%;
+    padding: 36px 28px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.icone {
+    width: 60px;
+    height: 60px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+.janelaaviso h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    color: #1a202c;
+}
+
+.janelaaviso p {
+    margin: 0 0 26px 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+#confirmar {
+    width: 100%;
+    padding: 13px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#confirmar:hover {
+    background-color: #1b5e20;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+}
+
 footer{
     background-color: var(--verde);
 }
@@ -780,6 +990,7 @@ footer{
     border: none;
     background-color: rgba(255, 255, 255, 0.11);
     border: 1px solid white;
+    color: white;
 }
 
 .bloco1 input:focus{
@@ -806,6 +1017,107 @@ footer{
     padding: 20px 55px;
     font-size: 12px;
     color: rgb(165, 164, 164);
+}
+
+.bloco1 input.erro-boletim {
+    border: 1.5px solid #d93025;
+    background-color: #fff8f8;
+    color: #d93025;
+    font-weight: 500;
+}
+
+.bloco1 input.erro-boletim::placeholder {
+    color: #d93025;
+    opacity: 1;
+}
+
+
+.boletimoverlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(3px);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.boletimoverlay.ativo {
+    display: flex;
+    animation: fadeInBoletim 0.25s ease;
+}
+
+.boletimjanela {
+    background-color: #ffffff;
+    max-width: 420px;
+    width: 100%;
+    padding: 36px 28px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.boletimicone {
+    width: 60px;
+    height: 60px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+}
+
+.boletimjanela h3 {
+    margin: 0 0 12px 0;
+    font-size: 22px;
+    color: #1a202c;
+}
+
+.boletimjanela p {
+    margin: 0 0 26px 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* Botão confirmar */
+#confirmarboletim {
+    width: 100%;
+    padding: 13px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#confirmarboletim:hover {
+    background-color: #1b5e20;
+}
+
+#confirmarboletim:active {
+    transform: scale(0.99);
+}
+
+@keyframes fadeInBoletim {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 
